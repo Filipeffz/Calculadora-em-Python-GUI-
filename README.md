@@ -19,4 +19,4 @@ Uma calculadora desktop simples e funcional desenvolvida em **Python** utilizand
 
 1. Clone este repositório (ou baixe o arquivo `calculadora.py`):
    ```bash
-   git clone [https://github.com/Filipeffz/Calculadora-em-Python-GUI-.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
+   git clone [https://github.com/Filipeffz/Calculadora-em-Python-GUI-.git](https://github.com/Filipeffz/Calculadora-em-Python-GUI.git)
